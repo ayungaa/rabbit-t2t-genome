@@ -1,0 +1,23 @@
+{
+  "title": "A Near Telomere-to-Telomere Genome Assembly of the Rabbit Using Haploid Embryonic Stem Cells",
+  "description": "Custom scripts and computational workflows used for the assembly, annotation, and comparative analysis of the NZW-T2T rabbit reference genome.",
+  "creators": [
+    {
+      "name": "Yunga A",
+      "affiliation": "China National Center for Bioinformation, Beijing, China.",
+      "orcid": "0009-0002-4723-4472"
+    }
+  ],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "NZW-T2T",
+    "Oryctolagus cuniculus",
+    "Rabbit",
+    "Genome assembly",
+    "Telomere-to-telomere"
+  ]
+}
