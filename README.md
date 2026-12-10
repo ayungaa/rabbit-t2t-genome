@@ -24,10 +24,8 @@ git clone https://github.com/ayungaa/rabbit-t2t-genome.git
 cd rabbit-t2t-genome
 ```
 
-Install the required software, modify the input and output paths in the scripts, and run the corresponding analysis commands. Example datasets are provided in `code/00.demo/`.
+Install the required software, and run the corresponding analysis commands. Example datasets are provided in `code/00.demo/`.
 
-
-For detailed software versions, parameters and analysis procedures, please refer to the Methods section of the associated manuscript.
 
 ## Citation
 
